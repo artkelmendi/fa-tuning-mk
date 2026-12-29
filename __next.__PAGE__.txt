@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3gi-27ym4n3f6.js"
+4:"/_next/static/chunks/0ougbcjr8zvk-.js"
+5:"/_next/static/chunks/23j0-6hy2y63r.js"
+6:"/_next/static/chunks/32li5q15fpiq8.js"
+7:"/_next/static/chunks/2cm2m45bni-zr.js"
+8:"/_next/static/chunks/3_4z-k7txmv0o.js"
+9:"/_next/static/chunks/31m9nm5wgj4ly.js"
+a:I[78299,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+b:I[89269,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+c:I[14059,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+d:I[7761,["$3","$4","$5","$6","$7","$8","$9"],"T"]
+e:I[22016,["$3","$4","$5","$6","$7","$8","$9"],""]
+f:I[97367,["$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
+10:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5","$6","$7","$8"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5","$6","$7","$8"],"$16"]
+18:I[27201,["$3","$4","$5","$6","$7","$8"],"IconMark"]
+13:X
+1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[[["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","section",null,{"className":"wrap flex flex-col gap-6 py-14 md:flex-row md:items-center md:gap-14 md:py-20","children":[["$","img",null,{"src":"/brand/wender-parts.webp","alt":"Wender Parts","width":1000,"height":726,"loading":"lazy","className":"w-[132px] shrink-0 md:w-[176px]"}],["$","p",null,{"className":"max-w-[40rem] flex-1 text-[19px] leading-[1.45] md:text-[23px]","children":["$","$Ld",null,{"children":"Jemi distributor zyrtar i Wender Parts: pjesë rezervë me shumicë dhe pakicë, me doganën të kryer nga ne."}]}],["$","$Le",null,{"href":"/wender-parts/","className":"btn btn-line self-start md:ml-auto md:self-auto","children":["$","$Ld",null,{"children":"Më shumë"}]}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/31m9nm5wgj4ly.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$13"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#143c54"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"FA Tuning — Pjesë tuning & auto dekor në Tetovë"}],["$","meta","1",{"name":"description","content":"Pjesë tuning për BMW, Volkswagen, Audi, Mercedes-Benz dhe Seat: parakolpa, body kit, front lip, difuzorë, drita dhe susta sportive. Dërgesa në Maqedoni të Veriut, Kosovë, Shqipëri dhe Mal të Zi."}],["$","meta","2",{"name":"application-name","content":"FA Tuning"}],["$","meta","3",{"name":"keywords","content":"FA Tuning,tuning Tetovë,pjesë tuning,auto dekor,parakolp,body kit,front lip,difuzor,susta sportive,BMW M-Tech,Golf GTI parakolp,Audi RS,Mercedes AMG,tuning Maqedoni"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","6",{"rel":"canonical","href":"https://fatuning-mk.com/"}],["$","meta","7",{"name":"format-detection","content":"telephone=no"}],["$","meta","8",{"property":"og:title","content":"FA Tuning — Pjesë tuning & auto dekor në Tetovë"}],["$","meta","9",{"property":"og:description","content":"Pjesë tuning për BMW, Volkswagen, Audi, Mercedes-Benz dhe Seat: parakolpa, body kit, front lip, difuzorë, drita dhe susta sportive. Dërgesa në Maqedoni të Veriut, Kosovë, Shqipëri dhe Mal të Zi."}],["$","meta","10",{"property":"og:url","content":"https://fatuning-mk.com/"}],["$","meta","11",{"property":"og:site_name","content":"FA Tuning"}],["$","meta","12",{"property":"og:locale","content":"sq_AL"}],["$","meta","13",{"property":"og:image","content":"https://fatuning-mk.com/og.jpg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"FA Tuning — pjesë tuning për BMW, VW, Audi dhe Mercedes-Benz"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"FA Tuning — Pjesë tuning & auto dekor në Tetovë"}],["$","meta","20",{"name":"twitter:description","content":"Pjesë tuning për BMW, Volkswagen, Audi, Mercedes-Benz dhe Seat: parakolpa, body kit, front lip, difuzorë, drita dhe susta sportive. Dërgesa në Maqedoni të Veriut, Kosovë, Shqipëri dhe Mal të Zi."}],["$","meta","21",{"name":"twitter:image","content":"https://fatuning-mk.com/og.jpg"}],["$","link","22",{"rel":"icon","href":"/icon.svg?icon.3vviuaewxu0a-.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","23",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$13"}},"u":"$@1a","b":"blaL1YfIfYZXrnDgkswQc"}
+11:null
+1a:true
+13:300
+13:C
+19:"$undefined"
+12:"$undefined"

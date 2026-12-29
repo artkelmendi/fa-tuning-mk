@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3gi-27ym4n3f6.js"
+4:"/_next/static/chunks/0ougbcjr8zvk-.js"
+5:"/_next/static/chunks/23j0-6hy2y63r.js"
+6:"/_next/static/chunks/32li5q15fpiq8.js"
+7:"/_next/static/chunks/2cm2m45bni-zr.js"
+8:"/_next/static/chunks/3_4z-k7txmv0o.js"
+9:I[39756,["$3","$4","$5","$6","$7","$8"],"default"]
+a:I[37457,["$3","$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/0y5py9px840ys.js"
+10:I[7761,["$3","$4","$5","$6","$7","$8","$f"],"T"]
+11:I[13193,["$3","$4","$5","$6","$7","$8","$f"],"default"]
+12:I[97367,["$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$3","$4","$5","$6","$7","$8"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4","$5","$6","$7","$8"],"$18"]
+1a:I[27201,["$3","$4","$5","$6","$7","$8"],"IconMark"]
+:HL["/brand/wender-parts.webp","image"]
+c:X
+c:C
+d:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"on-petrol pt-[var(--nav-h)]","children":["$","div",null,{"className":"wrap pt-8 pb-10 md:pt-14 md:pb-16","children":[["$","h1",null,{"className":"display h1 max-w-[18ch]","children":["$","$L10",null,{"children":"Distributor zyrtar i Wender Parts"}]}],"$undefined","$undefined"]}]}],["$","section",null,{"className":"wrap flex flex-col gap-7 pt-14 md:flex-row md:items-center md:gap-16 md:pt-24","children":[["$","img",null,{"src":"/brand/wender-parts.webp","alt":"Wender Parts","width":1000,"height":726,"className":"w-[170px] shrink-0 md:w-[260px]"}],["$","p",null,{"className":"max-w-[44rem] text-[19px] leading-[1.5] md:text-[25px]","children":["$","$L10",null,{"children":"Mbi 20.000 pjesë rezervë për vetura dhe automjete të lehta, me fokus te BMW dhe Mercedes-Benz: drita, karoceri, frena, pezullim, elektrikë, gomë dhe motor."}]}]]}],["$","section",null,{"className":"sec wrap","children":["$","$L11",null,{}]}],["$","section",null,{"className":"bg-paper-2","children":["$","div",null,{"className":"sec wrap grid gap-x-12 gap-y-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]","children":[["$","div",null,{"children":[["$","h2",null,{"className":"display h2","children":["$","$L10",null,{"children":"Doganën e kryejmë ne"}]}],["$","p",null,{"className":"mt-4 max-w-[28rem] text-[17px] leading-[1.6] text-fg-2 md:text-[19px]","children":["$","$L10",null,{"children":"Ti e merr pjesën te dera, në secilin nga këto vende."}]}]]}],["$","ul",null,{"className":"grid grid-cols-2 gap-x-4 gap-y-9 lg:grid-cols-4","children":[["$","li","Maqedoni e Veriut",{"className":"text-[16px]","children":[["$","img",null,{"src":"/brand/dogana/maqedoni.png","alt":"","loading":"lazy","className":"mb-4 h-[74px] w-auto object-contain md:h-[92px]"}],["$","$L10",null,{"children":"Maqedoni e Veriut"}]]}],["$","li","Kosovë",{"className":"text-[16px]","children":[["$","img",null,{"src":"/brand/dogana/kosove.webp","alt":"","loading":"lazy","className":"mb-4 h-[74px] w-auto object-contain md:h-[92px]"}],["$","$L10",null,{"children":"Kosovë"}]]}],["$","li","Shqipëri",{"className":"text-[16px]","children":[["$","img",null,{"src":"/brand/dogana/shqiperi.png","alt":"","loading":"lazy","className":"mb-4 h-[74px] w-auto object-contain md:h-[92px]"}],["$","$L10",null,{"children":"Shqipëri"}]]}],["$","li","Mali i Zi",{"className":"text-[16px]","children":[["$","img",null,{"src":"/brand/dogana/mali-i-zi.png","alt":"","loading":"lazy","className":"mb-4 h-[74px] w-auto object-contain md:h-[92px]"}],["$","$L10",null,{"children":"Mali i Zi"}]]}]]}]]}]}]],[["$","script","script-0",{"src":"/_next/static/chunks/0y5py9px840ys.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$d"}}]]
+1:[["children",{"s":"wender-parts","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#143c54"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Wender Parts · FA Tuning"}],["$","meta","1",{"name":"description","content":"FA Tuning është distributor zyrtar i Wender Parts: pjesë rezervë me shumicë dhe pakicë, të dërguara në Maqedoni të Veriut, Kosovë, Shqipëri dhe Mal të Zi, me doganën të kryer nga ne."}],["$","meta","2",{"name":"application-name","content":"FA Tuning"}],["$","meta","3",{"name":"keywords","content":"FA Tuning,tuning Tetovë,pjesë tuning,auto dekor,parakolp,body kit,front lip,difuzor,susta sportive,BMW M-Tech,Golf GTI parakolp,Audi RS,Mercedes AMG,tuning Maqedoni"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","6",{"rel":"canonical","href":"https://fatuning-mk.com/wender-parts/"}],["$","meta","7",{"name":"format-detection","content":"telephone=no"}],["$","meta","8",{"property":"og:title","content":"Wender Parts · FA Tuning"}],["$","meta","9",{"property":"og:description","content":"FA Tuning është distributor zyrtar i Wender Parts: pjesë rezervë me shumicë dhe pakicë, të dërguara në Maqedoni të Veriut, Kosovë, Shqipëri dhe Mal të Zi, me doganën të kryer nga ne."}],["$","meta","10",{"property":"og:url","content":"https://fatuning-mk.com/wender-parts/"}],["$","meta","11",{"property":"og:site_name","content":"FA Tuning"}],["$","meta","12",{"property":"og:locale","content":"sq_AL"}],["$","meta","13",{"property":"og:image","content":"https://fatuning-mk.com/og.jpg"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Wender Parts · FA Tuning"}],["$","meta","17",{"name":"twitter:description","content":"FA Tuning është distributor zyrtar i Wender Parts: pjesë rezervë me shumicë dhe pakicë, të dërguara në Maqedoni të Veriut, Kosovë, Shqipëri dhe Mal të Zi, me doganën të kryer nga ne."}],["$","meta","18",{"name":"twitter:image","content":"https://fatuning-mk.com/og.jpg"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.3vviuaewxu0a-.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","20",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$d"}},"u":"$@1c","b":"blaL1YfIfYZXrnDgkswQc"}
+14:null
+1c:true
+d:300
+d:C
+b:"$undefined"
+1b:"$undefined"
+15:"$undefined"

@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/24up3jbxkb_hw.css","style"]
+:HL["/_next/static/media/0fc2292e4fc36817.p.2yi3rfl90dug8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/img/city-m4.webp","image",{"imageSrcSet":"/img/city-m4-sm.webp 960w, /img/city-m4.webp 2000w","imageSizes":"(min-width: 1024px) 31vw, 46vw"}]
+:HL["/img/golf-rear.webp","image",{"imageSrcSet":"/img/golf-rear-sm.webp 960w, /img/golf-rear.webp 2000w","imageSizes":"(min-width: 1024px) 31vw, 46vw"}]
+:HL["/img/forest-m3.webp","image",{"imageSrcSet":"/img/forest-m3-sm.webp 960w, /img/forest-m3.webp 2000w","imageSizes":"(min-width: 1024px) 31vw, 46vw"}]
+:HL["/img/golf-motion.webp","image",{"imageSrcSet":"/img/golf-motion-sm.webp 960w, /img/golf-motion.webp 2000w","imageSizes":"(min-width: 1024px) 31vw, 46vw"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"galeria","h":64,"c":"$Q2"}]]
+0:{"b":"blaL1YfIfYZXrnDgkswQc","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
